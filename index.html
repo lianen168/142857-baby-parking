@@ -3,1243 +3,331 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>142857.baby - Alien AI Baby Technology Domain for Sale</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Comfortaa:wght@400;500;700&family=Nunito:wght@300;400;600;700&family=Orbitron:wght@400;500&display=swap" rel="stylesheet">
+    <title>142857.baby - The Cosmic Code of Creation</title>
     <style>
-        :root {
-            --alien-pink: #ff6b9d;
-            --baby-blue: #6ecbf5;
-            --pyramid-gold: #ffcc66;
-            --cosmic-purple: #c17bff;
-            --soft-lavender: #e6d7ff;
-            --space-black: #0a0e1a;
-            --starlight: #fff9e6;
-            --grid-color: rgba(255, 107, 157, 0.1);
-        }
-        
-        * {
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@300;400;700&family=Great+Vibes&display=swap');
+
+        body {
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            background-color: var(--space-black);
-            color: var(--starlight);
-            font-family: 'Nunito', sans-serif;
-            line-height: 1.7;
+            font-family: 'Poppins', sans-serif;
+            background-color: #000005;
+            color: #e0e0e0;
             overflow-x: hidden;
-            min-height: 100vh;
-            background-image: 
-                radial-gradient(circle at 15% 25%, rgba(255, 107, 157, 0.15) 0%, transparent 30%),
-                radial-gradient(circle at 85% 75%, rgba(110, 203, 245, 0.15) 0%, transparent 30%),
-                url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cpattern id='stars' width='10' height='10' patternUnits='userSpaceOnUse'%3E%3Ccircle cx='1' cy='1' r='1' fill='%23ff6b9d' opacity='0.3'/%3E%3Ccircle cx='6' cy='6' r='0.5' fill='%236ecbf5' opacity='0.3'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='100%' height='100%' fill='url(%23stars)'/%3E%3C/svg%3E");
+            text-align: center;
         }
-        
-        .cosmic-grid {
+
+        #bg-canvas {
             position: fixed;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
-            background-image: 
-                linear-gradient(var(--grid-color) 1px, transparent 1px),
-                linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
-            background-size: 80px 80px;
-            z-index: 1;
-            opacity: 0.3;
-            pointer-events: none;
-            transform: perspective(300px) rotateX(60deg);
-            transform-origin: center;
+            z-index: -1;
+            opacity: 0.4;
         }
-        
+
         .container {
-            max-width: 1200px;
+            max-width: 950px;
             margin: 0 auto;
-            padding: 0 25px;
+            padding: 40px 20px;
             position: relative;
-            z-index: 10;
+            z-index: 1;
         }
-        
-        /* Header */
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 40px 0;
-            border-bottom: 2px solid rgba(255, 107, 157, 0.4);
-            margin-bottom: 60px;
-            position: relative;
+
+        .header {
+            padding: 90px 0;
         }
-        
-        header::before {
-            content: '';
-            position: absolute;
-            bottom: -2px;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: linear-gradient(90deg, var(--alien-pink), var(--baby-blue), var(--pyramid-gold), var(--cosmic-purple));
-        }
-        
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-        }
-        
-        .logo-icon {
-            width: 80px;
-            height: 80px;
-            background: radial-gradient(circle at 30% 30%, var(--alien-pink) 0%, var(--baby-blue) 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 0 35px rgba(255, 107, 157, 0.5);
-            border: 3px solid var(--pyramid-gold);
-        }
-        
-        .logo-icon::before {
-            content: '𓆣';
-            font-size: 42px;
-            color: var(--starlight);
-            z-index: 2;
-            text-shadow: 0 0 15px rgba(255, 204, 102, 0.5);
-        }
-        
-        .logo-icon::after {
-            content: '';
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(circle at 50% 50%, transparent 30%, rgba(255,255,255,0.2) 70%, transparent 100%);
-            animation: gentle-pulse 6s infinite alternate ease-in-out;
-        }
-        
-        .logo-text {
-            font-family: 'Comfortaa', cursive;
-            font-size: 3.5rem;
-            font-weight: 900;
-            background: linear-gradient(90deg, var(--alien-pink), var(--baby-blue), var(--cosmic-purple));
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            letter-spacing: 1px;
-            line-height: 1;
-            text-shadow: 0 0 25px rgba(255, 107, 157, 0.3);
-        }
-        
-        .logo-subtitle {
-            font-family: 'Quicksand', sans-serif;
-            font-size: 1.1rem;
-            color: var(--baby-blue);
-            margin-top: 10px;
-            letter-spacing: 3px;
-        }
-        
-        .alien-baby-badge {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border: 2px solid var(--alien-pink);
-            padding: 18px 35px;
-            border-radius: 50px;
-            font-family: 'Comfortaa', cursive;
-            font-size: 1.2rem;
-            color: var(--soft-lavender);
+
+        .domain-title {
+            font-size: 5.5rem;
             font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            letter-spacing: 1px;
-            box-shadow: 0 0 30px rgba(255, 107, 157, 0.3);
+            text-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+        }
+
+        .domain-number {
+            font-family: 'Orbitron', sans-serif;
+            animation: pulse-glow 8s infinite;
         }
         
-        /* Hero Section */
-        .hero {
-            text-align: center;
-            padding: 60px 0 80px;
-            position: relative;
+        .domain-ext {
+            font-family: 'Great Vibes', cursive;
+            color: #c792ea;
+            font-size: 6rem;
+            animation: soft-glow 8s infinite alternate;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { color: #00ffff; text-shadow: 0 0 15px rgba(0, 255, 255, 0.5); }
+            50% { color: #ffffff; text-shadow: 0 0 30px rgba(0, 255, 255, 0.8); }
         }
         
-        .hero-title {
-            font-family: 'Comfortaa', cursive;
-            font-size: 4rem;
-            margin-bottom: 30px;
-            line-height: 1.2;
-            color: transparent;
-            background: linear-gradient(90deg, var(--alien-pink), var(--baby-blue));
-            -webkit-background-clip: text;
-            background-clip: text;
-            max-width: 1100px;
-            margin-left: auto;
-            margin-right: auto;
-            position: relative;
+        @keyframes soft-glow {
+            from { text-shadow: 0 0 10px rgba(199, 146, 234, 0.5); }
+            to { text-shadow: 0 0 25px rgba(199, 146, 234, 0.9); }
         }
-        
-        .hero-title span {
-            color: var(--pyramid-gold);
-            text-shadow: 0 0 20px rgba(255, 204, 102, 0.5);
-        }
-        
-        .mystery-badge {
-            display: inline-block;
-            background: rgba(255, 204, 102, 0.2);
-            border: 2px solid var(--pyramid-gold);
-            padding: 12px 30px;
-            border-radius: 50px;
-            font-family: 'Orbitron', monospace;
-            font-size: 1.1rem;
-            color: var(--pyramid-gold);
-            font-weight: 700;
-            margin: 25px 0 45px;
+
+        .subtitle {
+            font-size: 1.4rem;
+            margin-top: 15px;
+            font-weight: 300;
             letter-spacing: 2px;
+            color: #aaa;
+        }
+
+        .section {
+            padding: 60px 20px;
+            border-bottom: 1px solid #222;
         }
         
-        .hero-subtitle {
-            font-family: 'Quicksand', sans-serif;
-            font-size: 1.6rem;
-            color: var(--soft-lavender);
-            max-width: 1000px;
-            margin: 0 auto 70px;
-            line-height: 1.8;
+        .section:last-of-type {
+            border-bottom: none;
         }
-        
-        .highlight {
-            color: var(--baby-blue);
-            font-weight: 700;
-            text-shadow: 0 0 10px rgba(110, 203, 245, 0.5);
-        }
-        
-        .alien-highlight {
-            color: var(--alien-pink);
-            font-weight: 900;
-        }
-        
-        .mystery-highlight {
-            color: var(--pyramid-gold);
-            font-weight: 900;
-            font-family: 'Orbitron', monospace;
-        }
-        
-        /* Alien Baby Visualization */
-        .alien-baby-visual {
-            width: 100%;
-            max-width: 1000px;
-            height: 450px;
-            margin: 70px auto 90px;
-            position: relative;
-            background: rgba(20, 25, 50, 0.7);
-            border-radius: 30px;
-            overflow: hidden;
-            border: 3px solid rgba(255, 107, 157, 0.4);
-            box-shadow: 
-                inset 0 0 80px rgba(110, 203, 245, 0.2),
-                0 0 80px rgba(255, 107, 157, 0.3);
-        }
-        
-        .pyramid-crib {
-            position: absolute;
-            width: 300px;
-            height: 200px;
-            bottom: 80px;
-            left: 50%;
-            transform: translateX(-50%);
-            perspective: 1000px;
-        }
-        
-        .pyramid-side {
-            position: absolute;
-            width: 0;
-            height: 0;
-            border-left: 150px solid transparent;
-            border-right: 150px solid transparent;
-            border-bottom: 200px solid rgba(255, 204, 102, 0.2);
-            bottom: 0;
-        }
-        
-        .pyramid-side:nth-child(1) {
-            transform: rotateY(0deg) rotateX(60deg);
-            border-bottom-color: rgba(255, 107, 157, 0.3);
-        }
-        
-        .pyramid-side:nth-child(2) {
-            transform: rotateY(90deg) rotateX(60deg);
-            border-bottom-color: rgba(110, 203, 245, 0.3);
-        }
-        
-        .pyramid-side:nth-child(3) {
-            transform: rotateY(180deg) rotateX(60deg);
-            border-bottom-color: rgba(193, 123, 255, 0.3);
-        }
-        
-        .pyramid-side:nth-child(4) {
-            transform: rotateY(270deg) rotateX(60deg);
-            border-bottom-color: rgba(255, 204, 102, 0.3);
-        }
-        
-        .alien-baby {
-            position: absolute;
-            width: 120px;
-            height: 120px;
-            bottom: 100px;
-            left: 50%;
-            transform: translateX(-50%);
-            z-index: 10;
-        }
-        
-        .baby-body {
-            width: 80px;
-            height: 100px;
-            background: radial-gradient(circle at 30% 30%, var(--alien-pink) 0%, var(--cosmic-purple) 100%);
-            border-radius: 40% 40% 40% 40% / 60% 60% 40% 40%;
-            position: relative;
-            left: 20px;
-            box-shadow: 0 0 30px rgba(255, 107, 157, 0.5);
-            animation: baby-float 4s infinite ease-in-out;
-        }
-        
-        .baby-face {
-            position: absolute;
-            width: 60px;
-            height: 40px;
-            top: 25px;
-            left: 10px;
-        }
-        
-        .alien-eye {
-            position: absolute;
-            width: 20px;
-            height: 30px;
-            background: var(--baby-blue);
-            border-radius: 50%;
-            box-shadow: 0 0 15px var(--baby-blue);
-            animation: eye-blink 3s infinite;
-        }
-        
-        .eye-left { left: 5px; }
-        .eye-right { right: 5px; }
-        
-        .alien-mouth {
-            position: absolute;
-            width: 30px;
-            height: 15px;
-            background: var(--pyramid-gold);
-            border-radius: 0 0 30px 30px;
-            bottom: 0;
-            left: 15px;
-            animation: mouth-move 5s infinite alternate;
-        }
-        
-        .mystery-numbers {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            top: 0;
-            left: 0;
-            pointer-events: none;
-        }
-        
-        .floating-number {
-            position: absolute;
-            font-family: 'Orbitron', monospace;
-            font-size: 2rem;
-            font-weight: 900;
-            color: var(--pyramid-gold);
-            text-shadow: 0 0 20px rgba(255, 204, 102, 0.7);
-            animation: number-float 10s infinite linear;
-            opacity: 0.7;
-        }
-        
-        .ai-stars {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            top: 0;
-            left: 0;
-            pointer-events: none;
-        }
-        
-        .ai-star {
-            position: absolute;
-            width: 10px;
-            height: 10px;
-            background: var(--baby-blue);
-            border-radius: 50%;
-            box-shadow: 0 0 15px var(--baby-blue);
-            animation: star-twinkle 3s infinite alternate;
-        }
-        
-        /* Domain Meaning */
-        .meaning-section {
-            background: rgba(30, 35, 70, 0.8);
-            backdrop-filter: blur(10px);
-            border-radius: 30px;
-            padding: 80px 70px;
-            margin: 90px 0;
-            border: 3px solid rgba(110, 203, 245, 0.3);
-            box-shadow: 0 0 60px rgba(110, 203, 245, 0.2);
-        }
-        
-        .meaning-title {
-            font-family: 'Comfortaa', cursive;
-            font-size: 3.5rem;
-            text-align: center;
-            margin-bottom: 80px;
-            color: var(--alien-pink);
-            text-shadow: 0 0 30px rgba(255, 107, 157, 0.5);
-        }
-        
-        .meaning-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 50px;
-        }
-        
-        .meaning-card {
-            background: rgba(40, 45, 80, 0.9);
-            border-radius: 25px;
-            padding: 50px 40px;
-            border: 2px solid rgba(255, 204, 102, 0.3);
-            transition: all 0.4s ease;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .meaning-card:hover {
-            transform: translateY(-20px);
-            box-shadow: 0 30px 60px rgba(255, 107, 157, 0.3);
-            border-color: var(--alien-pink);
-        }
-        
-        .meaning-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 6px;
-            background: linear-gradient(90deg, var(--alien-pink), var(--baby-blue), var(--pyramid-gold));
-        }
-        
-        .card-icon {
-            font-size: 3.5rem;
-            color: var(--baby-blue);
-            margin-bottom: 30px;
-            filter: drop-shadow(0 0 15px rgba(110, 203, 245, 0.5));
-        }
-        
-        .card-title {
-            font-family: 'Comfortaa', cursive;
-            font-size: 2rem;
-            color: var(--soft-lavender);
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            color: #89d0ff;
             margin-bottom: 25px;
         }
-        
-        .card-text {
-            color: #d7eaff;
-            font-size: 1.2rem;
-            line-height: 1.8;
+
+        p {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            font-weight: 300;
+            max-width: 750px;
+            margin: 0 auto 20px auto;
         }
-        
-        /* Pricing */
-        .pricing-section {
-            background: rgba(30, 35, 70, 0.8);
-            backdrop-filter: blur(10px);
-            border-radius: 30px;
-            padding: 90px 80px;
-            margin: 100px 0;
-            text-align: center;
-            border: 3px solid rgba(193, 123, 255, 0.3);
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .pricing-title {
-            font-family: 'Comfortaa', cursive;
-            font-size: 3.5rem;
-            margin-bottom: 50px;
-            color: var(--pyramid-gold);
-            text-shadow: 0 0 30px rgba(255, 204, 102, 0.5);
-        }
-        
-        .total-price {
-            font-family: 'Comfortaa', cursive;
-            font-size: 6rem;
-            font-weight: 900;
-            color: var(--alien-pink);
-            margin: 60px 0;
-            text-shadow: 0 0 70px rgba(255, 107, 157, 0.7);
-            position: relative;
-            display: inline-block;
-        }
-        
-        .total-price::before, .total-price::after {
-            content: '𓆣';
-            position: absolute;
-            font-size: 4rem;
-            top: 50%;
-            transform: translateY(-50%);
-            animation: symbol-gentle 4s infinite alternate ease-in-out;
-        }
-        
-        .total-price::before {
-            left: -80px;
-        }
-        
-        .total-price::after {
-            right: -80px;
-        }
-        
-        .baby-note {
-            color: var(--baby-blue);
-            font-size: 1.5rem;
-            margin: 40px 0 80px;
-            font-family: 'Quicksand', sans-serif;
-            font-weight: 600;
-        }
-        
-        .payment-plan {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 40px;
-            margin: 90px 0 60px;
-        }
-        
-        .payment-phase {
-            flex: 1;
-            min-width: 320px;
-            max-width: 350px;
-            background: rgba(50, 55, 90, 0.9);
-            border-radius: 25px;
-            padding: 50px 40px;
-            border: 2px solid rgba(255, 107, 157, 0.4);
-            position: relative;
-            transition: all 0.3s ease;
-        }
-        
-        .payment-phase:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 70px rgba(255, 107, 157, 0.5);
-            border-color: var(--alien-pink);
-        }
-        
-        .phase-number {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 70px;
-            height: 70px;
-            background: linear-gradient(135deg, var(--alien-pink), var(--baby-blue));
-            color: var(--starlight);
-            border-radius: 50%;
-            font-weight: 900;
-            margin-bottom: 30px;
-            font-family: 'Comfortaa', cursive;
-            font-size: 2rem;
-            border: 3px solid var(--pyramid-gold);
-            box-shadow: 0 0 30px rgba(255, 107, 157, 0.5);
-        }
-        
-        .phase-price {
-            font-family: 'Comfortaa', cursive;
-            font-size: 3.2rem;
-            color: var(--baby-blue);
+
+        .highlight {
             font-weight: 700;
-            margin: 25px 0;
+            color: #c792ea;
         }
         
-        .phase-desc {
-            color: #d7eaff;
-            font-size: 1.3rem;
-            line-height: 1.6;
+        .code {
+            font-family: monospace;
+            background: rgba(255,255,255,0.1);
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #ffae57;
         }
-        
-        .price-note {
-            color: var(--cosmic-purple);
-            font-size: 1.4rem;
-            margin-top: 70px;
-            font-family: 'Quicksand', sans-serif;
-        }
-        
-        /* Contact */
-        .contact-section {
-            background: rgba(30, 35, 70, 0.8);
-            backdrop-filter: blur(10px);
-            border-radius: 30px;
-            padding: 90px 80px;
-            margin: 100px 0;
-            text-align: center;
-            border: 3px solid rgba(110, 203, 245, 0.3);
-        }
-        
-        .contact-title {
-            font-family: 'Comfortaa', cursive;
-            font-size: 3.5rem;
-            margin-bottom: 60px;
-            color: var(--baby-blue);
-            text-shadow: 0 0 30px rgba(110, 203, 245, 0.5);
-        }
-        
-        .alien-baby-quote {
-            font-family: 'Quicksand', sans-serif;
-            font-size: 1.8rem;
-            color: var(--soft-lavender);
-            max-width: 900px;
-            margin: 0 auto 70px;
-            padding: 35px;
-            border: 2px solid rgba(255, 204, 102, 0.4);
-            border-radius: 25px;
-            background: rgba(255, 204, 102, 0.1);
-            font-style: italic;
-            line-height: 1.8;
-        }
-        
-        .contact-email {
-            display: inline-flex;
-            align-items: center;
-            gap: 35px;
-            font-size: 2.5rem;
-            color: var(--pyramid-gold);
-            background: rgba(255, 204, 102, 0.1);
-            padding: 35px 65px;
-            border-radius: 25px;
-            text-decoration: none;
-            margin: 60px 0 80px;
-            transition: all 0.3s;
-            border: 3px solid rgba(255, 204, 102, 0.4);
-            font-family: 'Comfortaa', cursive;
-            letter-spacing: 2px;
-        }
-        
-        .contact-email:hover {
-            background: rgba(255, 204, 102, 0.2);
-            transform: scale(1.08);
-            box-shadow: 0 25px 70px rgba(255, 204, 102, 0.4);
-        }
-        
-        .contact-note {
-            color: var(--alien-pink);
-            font-size: 1.4rem;
-            margin-top: 50px;
-        }
-        
-        .cosmic-note {
-            color: var(--baby-blue);
-            font-size: 1.6rem;
-            margin-top: 70px;
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+
+        .domains-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 25px;
-            font-family: 'Comfortaa', cursive;
+            margin-top: 40px;
+        }
+
+        .domain-card {
+            background: rgba(0, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #005f5f;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .domain-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 255, 255, 0.15);
+        }
+
+        .domain-card h3 {
+            font-family: 'Orbitron', sans-serif;
+            color: #00ffff;
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .price-section {
+            background: rgba(137, 208, 255, 0.1);
+            padding: 50px 20px;
+            border-radius: 15px;
+            border: 1px solid #89d0ff;
+        }
+
+        .price {
+            font-size: 4.5rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 10px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .buy-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 18px 45px;
+            background: linear-gradient(45deg, #89d0ff, #c792ea);
+            color: #000;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 20px rgba(137, 208, 255, 0.3);
+        }
+
+        .buy-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 30px rgba(199, 146, 234, 0.4);
+        }
+
+        .contact-section {
+            padding: 40px 0;
         }
         
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 90px 0 80px;
-            border-top: 3px solid rgba(255, 107, 157, 0.2);
-            color: #b8dfff;
-            font-size: 1.1rem;
+        .email-link {
+            color: #89d0ff;
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 1.2rem;
+            border-bottom: 1px dashed #89d0ff;
+            transition: color 0.3s;
+        }
+
+        .email-link:hover {
+            color: #fff;
         }
         
-        .footer-logo {
-            font-family: 'Comfortaa', cursive;
-            font-size: 4rem;
-            font-weight: 900;
-            color: var(--alien-pink);
-            margin-bottom: 35px;
-            text-shadow: 0 0 40px rgba(255, 107, 157, 0.5);
+        #copy-notification {
+            display: inline-block;
+            margin-left: 15px;
+            color: #4caf50;
+            font-weight: bold;
+            opacity: 0;
+            transition: opacity 0.5s ease;
         }
-        
-        .baby-symbols {
-            font-size: 3.5rem;
-            color: var(--baby-blue);
-            margin: 50px 0;
-            letter-spacing: 30px;
-        }
-        
-        /* Animations */
-        @keyframes gentle-pulse {
-            0% { transform: scale(1); opacity: 0.3; }
-            100% { transform: scale(1.2); opacity: 0.6; }
-        }
-        
-        @keyframes baby-float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-30px); }
-        }
-        
-        @keyframes eye-blink {
-            0%, 90%, 100% { height: 30px; }
-            95% { height: 5px; }
-        }
-        
-        @keyframes mouth-move {
-            0% { width: 30px; }
-            100% { width: 40px; }
-        }
-        
-        @keyframes number-float {
-            0% { transform: translateY(0) rotate(0deg); opacity: 0.3; }
-            50% { transform: translateY(-100px) rotate(180deg); opacity: 0.8; }
-            100% { transform: translateY(0) rotate(360deg); opacity: 0.3; }
-        }
-        
-        @keyframes star-twinkle {
-            0% { opacity: 0.2; transform: scale(1); }
-            100% { opacity: 1; transform: scale(1.5); }
-        }
-        
-        @keyframes symbol-gentle {
-            0% { transform: translateY(-50%) scale(1); opacity: 0.7; }
-            100% { transform: translateY(-50%) scale(1.3); opacity: 1; }
-        }
-        
-        /* Responsive */
-        @media (max-width: 1200px) {
-            .hero-title {
-                font-size: 3.5rem;
-            }
-            
-            .logo-text {
-                font-size: 3rem;
-            }
-            
-            .alien-baby-visual {
-                height: 400px;
-            }
-        }
-        
-        @media (max-width: 992px) {
-            .hero-title {
-                font-size: 3rem;
-            }
-            
-            .logo-text {
-                font-size: 2.6rem;
-            }
-            
-            .meaning-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .alien-baby-visual {
-                height: 350px;
-            }
-            
-            .payment-plan {
-                flex-direction: column;
-                align-items: center;
-            }
-            
-            .payment-phase {
-                width: 100%;
-                max-width: 450px;
-            }
-        }
-        
-        @media (max-width: 768px) {
-            header {
-                flex-direction: column;
-                gap: 40px;
-                text-align: center;
-                padding: 40px 0;
-            }
-            
-            .hero-title {
-                font-size: 2.5rem;
-            }
-            
-            .hero-subtitle {
-                font-size: 1.4rem;
-            }
-            
-            .logo-text {
-                font-size: 2.3rem;
-            }
-            
-            .logo-icon {
-                width: 70px;
-                height: 70px;
-            }
-            
-            .logo-icon::before {
-                font-size: 36px;
-            }
-            
-            .alien-baby-badge {
-                padding: 15px 28px;
-                font-size: 1.1rem;
-            }
-            
-            .alien-baby-visual {
-                height: 300px;
-                margin: 60px auto 80px;
-            }
-            
-            .total-price {
-                font-size: 4.5rem;
-            }
-            
-            .contact-email {
-                font-size: 2rem;
-                padding: 30px 50px;
-            }
-            
-            .meaning-title,
-            .pricing-title,
-            .contact-title {
-                font-size: 2.8rem;
-            }
-            
-            .pricing-section,
-            .contact-section,
-            .meaning-section {
-                padding: 70px 40px;
-            }
-        }
-        
-        @media (max-width: 576px) {
-            .hero-title {
-                font-size: 2rem;
-            }
-            
-            .logo-text {
-                font-size: 2rem;
-            }
-            
-            .logo-icon {
-                width: 60px;
-                height: 60px;
-            }
-            
-            .logo-icon::before {
-                font-size: 30px;
-            }
-            
-            .alien-baby-badge {
-                padding: 12px 22px;
-                font-size: 1rem;
-            }
-            
-            .meaning-title,
-            .pricing-title,
-            .contact-title {
-                font-size: 2.3rem;
-            }
-            
-            .total-price {
-                font-size: 3.5rem;
-            }
-            
-            .footer-logo {
-                font-size: 3rem;
-            }
-            
-            .baby-symbols {
-                font-size: 2.5rem;
-                letter-spacing: 20px;
-            }
-            
-            .container {
-                padding: 0 20px;
-            }
-        }
+
     </style>
 </head>
 <body>
-    <div class="cosmic-grid"></div>
-    
+
+    <canvas id="bg-canvas"></canvas>
+
     <div class="container">
-        <header>
-            <div class="logo">
-                <div class="logo-icon"></div>
-                <div>
-                    <div class="logo-text">142857.BABY</div>
-                    <div class="logo-subtitle">PYRAMID NUMBER + BABY | 6 CHARACTERS</div>
-                </div>
-            </div>
-            <div class="alien-baby-badge">
-                <i class="fas fa-star-and-crescent"></i> ALIEN AI BABY TECHNOLOGY
-            </div>
+        <header class="header">
+            <h1 class="domain-title">
+                <span class="domain-number">142857</span><span class="domain-ext">.baby</span>
+            </h1>
+            <p class="subtitle">The Cosmic Code of Creation</p>
         </header>
+
+        <section class="section">
+            <h2>A Number of Cosmic Order. A Word of New Life.</h2>
+            <p>
+                <span class="highlight">142857</span>. A number whispered in the halls of ancient mystics and modern mathematicians. It is the "Carousel Number," the eternal cycle born from <code class="code">1 ÷ 7</code>, a perfect, self-contained system that dances with the laws of the universe.
+            </p>
+            <p>
+                <span class="highlight">.baby</span>. A word that holds the universe of potential. It is the beginning, the innocence, the raw material of the future. It is life's most profound miracle.
+            </p>
+            <p>
+                Together, <code class="code">142857.baby</code> is a paradox and a prophecy: a <span class="highlight">miracle child born from the universe's secret code</span>. It signifies a creation perfectly aligned with cosmic law, a destiny intertwined with eternal order.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>The 6 Realms of Cosmic Potential</h2>
+            <p>This domain is a beacon for ventures that dare to explore the intersection of the known and the unknown, the scientific and the spiritual. Its destiny lies in projects that redefine our future.</p>
+            <div class="domains-grid">
+                <div class="domain-card"><h3>1. AI & Digital Consciousness</h3><p>Platforms exploring the birth of artificial general intelligence, digital sentience, and the philosophical implications of silicon-based life.</p></div>
+                <div class="domain-card"><h3>2. Neo-Metaphysics & Esoteric Tech</h3><p>Brands merging ancient wisdom (like numerology, sacred geometry) with modern technology, creating tools for spiritual exploration.</p></div>
+                <div class="domain-card"><h3>3. Next-Gen Genetics & Human Potential</h3><p>Ventures focused on the future of humanity, genetic editing, and unlocking the "code" of human potential for longevity and intelligence.</p></div>
+                <div class="domain-card"><h3>4. Immersive Edutainment & Sci-Fi Worlds</h3><p>Creating educational experiences, games, or cinematic universes based on cosmic mysteries, ancient civilizations, and future possibilities.</p></div>
+                <div class="domain-card"><h3>5. Quantum Phenomena & Web3</h3><p>Projects at the bleeding edge of technology, where the strange laws of quantum physics meet the decentralized structure of the new internet.</p></div>
+                <div class="domain-card"><h3>6. The Unexplained & Alien Disclosure</h3><p>A central hub for research, discussion, and authentic documentation of UFOs, ancient astronaut theories, and humanity's place among the stars.</p></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="price-section">
+                <h2>Own The Universal Constant of Creation</h2>
+                <div class="price">$369 USD</div>
+                <a href="https://www.spaceship.com/s/buy/142857.baby/ASzg2RWAywzFRE7f" target="_blank" class="buy-button">Secure This Cosmic Asset</a>
+            </div>
+        </section>
         
-        <main>
-            <section class="hero">
-                <h1 class="hero-title">Where <span>Alien Mathematics</span> Meets <span>Baby Technology</span></h1>
-                
-                <div class="mystery-badge">
-                    <i class="fas fa-pyramid"></i> 142857 × n = CYCLIC SEQUENCE
-                </div>
-                
-                <p class="hero-subtitle">
-                    <span class="highlight">142857.baby</span> represents the mysterious convergence of <span class="mystery-highlight">pyramid mathematics</span> with <span class="alien-highlight">extraterrestrial baby technology</span>. 
-                    The number <span class="mystery-highlight">142857</span> is the ancient cyclic number from the Great Pyramid - a mathematical marvel that when multiplied by 1-6 always returns to itself in rotating sequence. 
-                    Combined with <span class="highlight">.baby</span>, this domain is perfect for <span class="alien-highlight">alien-inspired baby products</span>, <span class="alien-highlight">cosmic maternity technology</span>, and <span class="alien-highlight">AI-powered infant care</span> systems based on extraterrestrial wisdom.
-                </p>
-                
-                <div class="alien-baby-visual" id="alienBabyVisual">
-                    <div class="pyramid-crib">
-                        <div class="pyramid-side"></div>
-                        <div class="pyramid-side"></div>
-                        <div class="pyramid-side"></div>
-                        <div class="pyramid-side"></div>
-                    </div>
-                    <div class="alien-baby">
-                        <div class="baby-body">
-                            <div class="baby-face">
-                                <div class="alien-eye eye-left"></div>
-                                <div class="alien-eye eye-right"></div>
-                                <div class="alien-mouth"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mystery-numbers" id="mysteryNumbers"></div>
-                    <div class="ai-stars" id="aiStars"></div>
-                </div>
-            </section>
-            
-            <section class="meaning-section">
-                <h2 class="meaning-title">The Alien-AI Baby Revolution</h2>
-                
-                <div class="meaning-grid">
-                    <div class="meaning-card">
-                        <div class="card-icon">
-                            <i class="fas fa-infant"></i>
-                        </div>
-                        <div class="card-title">Cosmic Baby Technology</div>
-                        <div class="card-text">
-                            Perfect for alien-inspired baby monitors, AI-powered cribs, extraterrestrial learning systems, and cosmic maternity wear that incorporates ancient mathematical wisdom with modern AI.
-                        </div>
-                    </div>
-                    
-                    <div class="meaning-card">
-                        <div class="card-icon">
-                            <i class="fas fa-brain"></i>
-                        </div>
-                        <div class="card-title">AI-Parenting Systems</div>
-                        <div class="card-text">
-                            Intelligent baby care systems that use AI algorithms based on the 142857 cyclic pattern to predict needs, optimize sleep cycles, and enhance early childhood development.
-                        </div>
-                    </div>
-                    
-                    <div class="meaning-card">
-                        <div class="card-icon">
-                            <i class="fas fa-star-of-life"></i>
-                        </div>
-                        <div class="card-title">Pyramid Wisdom</div>
-                        <div class="card-text">
-                            142857 holds ancient mathematical secrets that may unlock new understandings of human development. Perfect for educational toys, learning systems, and developmental tools.
-                        </div>
-                    </div>
-                </div>
-            </section>
-            
-            <section class="pricing-section">
-                <h2 class="pricing-title">Cosmic Price & Gentle Payment Plan</h2>
-                <div class="total-price">$3,690</div>
-                
-                <p class="baby-note">
-                    <i class="fas fa-baby"></i> 369 Represents the Complete Cycle of Birth, Growth, and Development
-                </p>
-                
-                <div class="payment-plan" id="paymentPlan">
-                    <!-- 3 phases will be generated by JavaScript -->
-                </div>
-                
-                <p class="price-note">
-                    <i class="fas fa-heart"></i> All transactions secured with gentle care through Escrow.com. 369 symbolizes the perfect cycle of cosmic baby development.
-                </p>
-            </section>
-            
-            <section class="contact-section">
-                <h2 class="contact-title">Welcome the Cosmic Baby Future</h2>
-                
-                <div class="alien-baby-quote">
-                    "The ancient number 142857 may hold keys to understanding human development cycles. Combined with AI baby technology, we can create the next generation of infant care and early childhood development systems."
-                </div>
-                
-                <p style="font-size: 1.5rem; color: #d7eaff; max-width: 950px; margin: 0 auto 60px;">
-                    Contact me to acquire 142857.baby for your alien-inspired baby tech startup, cosmic maternity brand, or AI-powered parenting platform.
-                </p>
-                
-                <a href="mailto:joshua369x@gmail.com" class="contact-email">
-                    <i class="fas fa-baby-carriage"></i>
-                    joshua369x@gmail.com
-                </a>
-                
-                <p class="contact-note">
-                    Share details about your baby technology project or cosmic parenting platform. I respond to gentle cosmic inquiries within 24 hours.
-                </p>
-                
-                <div class="cosmic-note">
-                    <i class="fas fa-moon"></i> 6-character .baby domains with alien mathematical significance are exceptionally rare and valuable
-                </div>
-            </section>
-        </main>
-        
-        <footer>
-            <div class="footer-logo">142857.BABY</div>
-            <p>Where Pyramid Mathematics Meets Alien-AI Baby Technology</p>
-            <div class="baby-symbols">👽 🍼 ✨</div>
-            <p style="margin-top: 50px;">&copy; 2023 142857.baby Domain Sale. All rights reserved.</p>
-            <p style="margin-top: 35px; font-size: 1rem; color: var(--baby-blue);">Domain sale by loving owner | For cosmic baby technology and alien parenting projects only</p>
+        <footer class="contact-section">
+            <p>For inquiries and alternative proposals, please contact:</p>
+            <p>
+                <span id="email" class="email-link">joshua369x@gmail.com</span>
+                <span id="copy-notification">Copied!</span>
+            </p>
         </footer>
+
     </div>
 
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // 创建神秘数字漂浮
-            const mysteryNumbers = document.getElementById('mysteryNumbers');
-            const digits = ['1', '4', '2', '8', '5', '7'];
-            
-            // 创建漂浮数字
-            digits.forEach((digit, index) => {
-                for(let i = 0; i < 3; i++) { // 每个数字创建3个实例
-                    const numberElement = document.createElement('div');
-                    numberElement.className = 'floating-number';
-                    numberElement.textContent = digit;
-                    
-                    // 随机位置
-                    const left = Math.random() * 90 + 5;
-                    const top = Math.random() * 90 + 5;
-                    
-                    numberElement.style.left = `${left}%`;
-                    numberElement.style.top = `${top}%`;
-                    
-                    // 随机大小和颜色
-                    const size = Math.random() * 2 + 1.5;
-                    numberElement.style.fontSize = `${size}rem`;
-                    
-                    const colors = ['#ff6b9d', '#6ecbf5', '#ffcc66', '#c17bff'];
-                    const color = colors[Math.floor(Math.random() * colors.length)];
-                    numberElement.style.color = color;
-                    numberElement.style.textShadow = `0 0 25px ${color}`;
-                    
-                    // 随机动画延迟和持续时间
-                    const delay = Math.random() * 10;
-                    const duration = Math.random() * 15 + 10;
-                    numberElement.style.animationDelay = `${delay}s`;
-                    numberElement.style.animationDuration = `${duration}s`;
-                    
-                    mysteryNumbers.appendChild(numberElement);
-                }
-            });
-            
-            // 创建AI星星
-            const aiStars = document.getElementById('aiStars');
-            
-            for(let i = 0; i < 20; i++) {
-                const star = document.createElement('div');
-                star.className = 'ai-star';
-                
-                // 随机位置
-                const left = Math.random() * 95 + 2.5;
-                const top = Math.random() * 95 + 2.5;
-                
-                star.style.left = `${left}%`;
-                star.style.top = `${top}%`;
-                
-                // 随机大小和颜色
-                const size = Math.random() * 8 + 5;
-                star.style.width = `${size}px`;
-                star.style.height = `${size}px`;
-                
-                const colors = ['#6ecbf5', '#ff6b9d', '#ffcc66'];
-                const color = colors[Math.floor(Math.random() * colors.length)];
-                star.style.background = color;
-                star.style.boxShadow = `0 0 ${size * 2}px ${color}`;
-                
-                // 随机动画延迟
-                const delay = Math.random() * 3;
-                star.style.animationDelay = `${delay}s`;
-                
-                aiStars.appendChild(star);
+        // Background Animation
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        let particles = [];
+        const particleChars = ['1', '4', '2', '8', '5', '7', '△', '⊛']; 
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 18 + 4;
+                this.speedY = Math.random() * 0.8 + 0.2;
+                this.char = particleChars[Math.floor(Math.random() * particleChars.length)];
+                this.opacity = Math.random() * 0.5 + 0.1;
+                this.color = this.char === '△' ? '#ffd700' : (this.char === '⊛' ? '#c792ea' : '#00ffff');
             }
-            
-            // 创建3期付款计划
-            const paymentPlan = document.getElementById('paymentPlan');
-            const phaseDescriptions = [
-                "Gentle initial deposit to secure this cosmic baby domain",
-                "Mid-phase payment during alien-AI baby tech development",
-                "Final payment for complete cosmic ownership transfer"
-            ];
-            
-            for(let i = 1; i <= 3; i++) {
-                const phase = document.createElement('div');
-                phase.className = 'payment-phase';
-                
-                phase.innerHTML = `
-                    <div class="phase-number">${i}</div>
-                    <div class="phase-price">$1,230</div>
-                    <div class="phase-desc">${phaseDescriptions[i-1]}</div>
-                `;
-                
-                // 添加悬停效果
-                phase.addEventListener('mouseenter', function() {
-                    this.style.borderColor = '#6ecbf5';
-                    this.style.boxShadow = '0 0 80px rgba(110, 203, 245, 0.6)';
-                });
-                
-                phase.addEventListener('mouseleave', function() {
-                    this.style.borderColor = 'rgba(255, 107, 157, 0.4)';
-                    this.style.boxShadow = '0 0 70px rgba(255, 107, 157, 0.5)';
-                });
-                
-                paymentPlan.appendChild(phase);
-            }
-            
-            // 添加背景漂浮婴儿用品
-            const body = document.body;
-            const babyItems = ['🍼', '👶', '🚼', '🧸', '🪀', '📚', '🎈', '✨', '🌟', '🌙', '☁️', '🌈'];
-            
-            for(let i = 0; i < 25; i++) {
-                const item = document.createElement('div');
-                item.style.position = 'fixed';
-                item.style.zIndex = '2';
-                item.style.pointerEvents = 'none';
-                
-                // 随机位置
-                item.style.left = Math.random() * 100 + 'vw';
-                item.style.top = Math.random() * 100 + 'vh';
-                
-                // 随机物品
-                const randomItem = babyItems[Math.floor(Math.random() * babyItems.length)];
-                item.textContent = randomItem;
-                
-                // 随机大小和透明度
-                const size = Math.random() * 40 + 25;
-                item.style.fontSize = `${size}px`;
-                item.style.opacity = Math.random() * 0.15 + 0.05;
-                
-                // 随机颜色
-                const colors = ['#ff6b9d', '#6ecbf5', '#ffcc66'];
-                const color = colors[Math.floor(Math.random() * colors.length)];
-                item.style.color = color;
-                item.style.textShadow = `0 0 ${size}px ${color}`;
-                
-                // 浮动动画
-                item.style.animation = `baby-float ${Math.random() * 30 + 20}s infinite linear`;
-                
-                body.appendChild(item);
-            }
-            
-            // 显示142857的循环序列
-            const sequenceElement = document.createElement('div');
-            sequenceElement.style.position = 'absolute';
-            sequenceElement.style.bottom = '20px';
-            sequenceElement.style.left = '50%';
-            sequenceElement.style.transform = 'translateX(-50%)';
-            sequenceElement.style.fontFamily = "'Orbitron', monospace";
-            sequenceElement.style.color = '#ffcc66';
-            sequenceElement.style.fontSize = '1.1rem';
-            sequenceElement.style.opacity = '0.8';
-            sequenceElement.style.textAlign = 'center';
-            sequenceElement.style.zIndex = '10';
-            sequenceElement.style.background = 'rgba(0, 0, 0, 0.5)';
-            sequenceElement.style.padding = '15px';
-            sequenceElement.style.borderRadius = '10px';
-            sequenceElement.style.border = '1px solid rgba(255, 204, 102, 0.3)';
-            
-            sequenceElement.innerHTML = `
-                <div style="margin-bottom: 5px; color: #6ecbf5;">The Cyclic Number:</div>
-                <div>142857 × 1 = 142857</div>
-                <div>142857 × 2 = 285714</div>
-                <div>142857 × 3 = 428571</div>
-                <div style="margin-top: 8px;">142857 × 4 = 571428</div>
-                <div>142857 × 5 = 714285</div>
-                <div>142857 × 6 = 857142</div>
-            `;
-            
-            document.getElementById('alienBabyVisual').appendChild(sequenceElement);
-            
-            // 价格动画效果
-            const priceElement = document.querySelector('.total-price');
-            let priceOriginal = true;
-            
-            setInterval(() => {
-                if (priceOriginal) {
-                    priceElement.textContent = '$3,689';
-                    priceElement.style.color = '#6ecbf5';
-                    priceElement.style.textShadow = '0 0 80px rgba(110, 203, 245, 0.8)';
-                } else {
-                    priceElement.textContent = '$3,690';
-                    priceElement.style.color = '#ff6b9d';
-                    priceElement.style.textShadow = '0 0 70px rgba(255, 107, 157, 0.7)';
-                }
-                priceOriginal = !priceOriginal;
-            }, 3500);
-            
-            // 外星婴儿互动
-            const alienBaby = document.querySelector('.alien-baby');
-            const babyBody = document.querySelector('.baby-body');
-            
-            alienBaby.addEventListener('mouseenter', function() {
-                babyBody.style.transform = 'scale(1.2)';
-                babyBody.style.transition = 'transform 0.3s ease';
-                babyBody.style.boxShadow = '0 0 50px rgba(255, 107, 157, 0.8)';
-                
-                // 播放外星声音效果
-                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
-                const oscillator = audioContext.createOscillator();
-                const gainNode = audioContext.createGain();
-                
-                oscillator.connect(gainNode);
-                gainNode.connect(audioContext.destination);
-                
-                oscillator.frequency.setValueAtTime(440, audioContext.currentTime);
-                oscillator.frequency.setValueAtTime(880, audioContext.currentTime + 0.1);
-                
-                gainNode.gain.setValueAtTime(0.1, audioContext.currentTime);
-                gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.3);
-                
-                oscillator.start();
-                oscillator.stop(audioContext.currentTime + 0.3);
-            });
-            
-            alienBaby.addEventListener('mouseleave', function() {
-                babyBody.style.transform = 'scale(1)';
-                babyBody.style.boxShadow = '0 0 30px rgba(255, 107, 157, 0.5)';
-            });
-            
-            // 星星点击效果
-            document.querySelectorAll('.ai-star').forEach(star => {
-                star.addEventListener('click', function() {
-                    this.style.transform = 'scale(2)';
-                    this.style.opacity = '0';
-                    this.style.transition = 'transform 0.5s ease, opacity 0.5s ease';
-                    
-                    setTimeout(() => {
-                        this.style.transform = 'scale(1)';
-                        this.style.opacity = '1';
-                        this.style.transition = 'transform 0.5s ease, opacity 0.5s ease';
-                    }, 500);
-                });
-            });
-            
-            // 标题打字机效果
-            const heroTitle = document.querySelector('.hero-title');
-            const originalTitle = heroTitle.innerHTML;
-            heroTitle.innerHTML = '';
-            let titleIndex = 0;
-            
-            function typeTitle() {
-                if (titleIndex < originalTitle.length) {
-                    heroTitle.innerHTML += originalTitle.charAt(titleIndex);
-                    titleIndex++;
-                    setTimeout(typeTitle, 60);
+            update() {
+                this.y -= this.speedY;
+                if (this.y < -this.size) {
+                    this.y = canvas.height + this.size;
+                    this.x = Math.random() * canvas.width;
                 }
             }
-            
-            // 延迟开始打字效果
-            setTimeout(typeTitle, 1000);
+            draw() {
+                ctx.globalAlpha = this.opacity;
+                ctx.fillStyle = this.color;
+                ctx.font = this.size + 'px Orbitron';
+                ctx.fillText(this.char, this.x, this.y);
+            }
+        }
+
+        function initParticles() {
+            particles = [];
+            let particleCount = (canvas.width * canvas.height) / 20000;
+            for (let i = 0; i < particleCount; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].update();
+                particles[i].draw();
+            }
+            requestAnimationFrame(animate);
+        }
+
+        initParticles();
+        animate();
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            initParticles();
+        });
+
+        // Email copy
+        const emailLink = document.getElementById('email');
+        const notification = document.getElementById('copy-notification');
+        emailLink.addEventListener('click', () => {
+            navigator.clipboard.writeText('joshua369x@gmail.com').then(() => {
+                notification.style.opacity = '1';
+                setTimeout(() => {
+                    notification.style.opacity = '0';
+                }, 2000);
+            });
         });
     </script>
 </body>
