@@ -3,208 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>142857.baby - The Cosmic Code of Creation</title>
+    <title>142857.baby - The Cosmic Code of Creation | Premium Domain</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="142857.baby: A premium domain merging the cosmic cycle number 142857 with the genesis of new life. Perfect for AI, esoteric tech, and future-forward ventures.">
+    <meta name="keywords" content="142857.baby, 142857, cosmic code, sacred geometry, AI domain, premium domain name, esoteric tech, digital consciousness, web3 domain">
+    
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.142857.baby/"> <!-- Replace with your actual URL -->
+    <meta property="og:title" content="142857.baby - The Cosmic Code of Creation">
+    <meta property="og:description" content="A miracle child born from the universe's secret code. Own the domain of cosmic potential.">
+    <meta property="og:image" content="https://www.142857.baby/social-preview.jpg"> <!-- Replace with a valid image URL -->
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.142857.baby/"> <!-- Replace with your actual URL -->
+    <meta name="twitter:title" content="142857.baby - The Cosmic Code of Creation">
+    <meta name="twitter:description" content="A miracle child born from the universe's secret code. Own the domain of cosmic potential.">
+    <meta name="twitter:image" content="https://www.142857.baby/social-preview.jpg"> <!-- Replace with a valid image URL -->
+
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@300;400;700&family=Great+Vibes&display=swap');
-
         body {
-            margin: 0;
-            padding: 0;
-            font-family: 'Poppins', sans-serif;
-            background-color: #000005;
-            color: #e0e0e0;
-            overflow-x: hidden;
-            text-align: center;
+            margin: 0; padding: 0; font-family: 'Poppins', sans-serif;
+            background-color: #000005; color: #e0e0e0; overflow-x: hidden; text-align: center;
         }
-
-        #bg-canvas {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-            opacity: 0.4;
-        }
-
-        .container {
-            max-width: 950px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .header {
-            padding: 90px 0;
-        }
-
-        .domain-title {
-            font-size: 5.5rem;
-            font-weight: 700;
-            text-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
-        }
-
-        .domain-number {
-            font-family: 'Orbitron', sans-serif;
-            animation: pulse-glow 8s infinite;
-        }
+        #bg-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; opacity: 0.4; }
+        .container { max-width: 950px; margin: 0 auto; padding: 40px 20px; position: relative; z-index: 1; }
+        .header { padding: 90px 0; }
+        .domain-title { font-size: clamp(3rem, 8vw, 5.5rem); font-weight: 700; text-shadow: 0 0 20px rgba(0, 255, 255, 0.6); }
+        .domain-number { font-family: 'Orbitron', sans-serif; animation: pulse-glow 8s infinite; }
+        .domain-ext { font-family: 'Great Vibes', cursive; color: #c792ea; font-size: clamp(3.5rem, 9vw, 6rem); animation: soft-glow 8s infinite alternate; }
+        @keyframes pulse-glow { 0%, 100% { color: #00ffff; text-shadow: 0 0 15px rgba(0, 255, 255, 0.5); } 50% { color: #ffffff; text-shadow: 0 0 30px rgba(0, 255, 255, 0.8); } }
+        @keyframes soft-glow { from { text-shadow: 0 0 10px rgba(199, 146, 234, 0.5); } to { text-shadow: 0 0 25px rgba(199, 146, 234, 0.9); } }
+        .subtitle { font-size: 1.4rem; margin-top: 15px; font-weight: 300; letter-spacing: 2px; color: #aaa; }
+        .section { padding: 60px 20px; border-bottom: 1px solid #222; }
+        .section:last-of-type { border-bottom: none; }
+        h2 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.8rem, 4vw, 2.5rem); color: #89d0ff; margin-bottom: 25px; }
+        p { font-size: 1.15rem; line-height: 1.9; font-weight: 300; max-width: 750px; margin: 0 auto 20px auto; }
+        .highlight { font-weight: 700; color: #c792ea; }
+        .code { font-family: monospace; background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px; color: #ffae57; }
+        .domains-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 40px; }
+        .domain-card { background: rgba(0, 255, 255, 0.05); padding: 30px; border-radius: 12px; border: 1px solid #005f5f; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .domain-card:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0, 255, 255, 0.15); }
+        .domain-card h3 { font-family: 'Orbitron', sans-serif; color: #00ffff; margin-top: 0; font-size: 1.4rem; }
         
-        .domain-ext {
-            font-family: 'Great Vibes', cursive;
-            color: #c792ea;
-            font-size: 6rem;
-            animation: soft-glow 8s infinite alternate;
-        }
-
-        @keyframes pulse-glow {
-            0%, 100% { color: #00ffff; text-shadow: 0 0 15px rgba(0, 255, 255, 0.5); }
-            50% { color: #ffffff; text-shadow: 0 0 30px rgba(0, 255, 255, 0.8); }
-        }
+        .price-section { background: rgba(137, 208, 255, 0.1); padding: 50px 20px; border-radius: 15px; border: 1px solid #89d0ff; margin-bottom: 40px; }
+        .price { font-size: 4.5rem; font-weight: 700; color: #fff; margin-bottom: 10px; font-family: 'Orbitron', sans-serif; }
+        .buy-button { display: inline-block; margin-top: 30px; padding: 18px 45px; background: linear-gradient(45deg, #89d0ff, #c792ea); color: #000; text-decoration: none; font-size: 1.5rem; font-weight: 700; border-radius: 50px; transition: transform 0.3s ease, box-shadow 0.3s ease; box-shadow: 0 5px 20px rgba(137, 208, 255, 0.3); }
+        .buy-button:hover { transform: scale(1.05); box-shadow: 0 8px 30px rgba(199, 146, 234, 0.4); }
         
-        @keyframes soft-glow {
-            from { text-shadow: 0 0 10px rgba(199, 146, 234, 0.5); }
-            to { text-shadow: 0 0 25px rgba(199, 146, 234, 0.9); }
-        }
+        /* Offer Form Styles */
+        .offer-form-container { background: rgba(199, 146, 234, 0.05); padding: 40px 20px; border-radius: 15px; border: 1px solid #c792ea; max-width: 600px; margin: 0 auto; box-shadow: 0 0 20px rgba(199, 146, 234, 0.1); }
+        .offer-form-container h3 { font-family: 'Orbitron', sans-serif; color: #c792ea; font-size: 1.8rem; margin-top: 0; margin-bottom: 10px; }
+        .offer-form-container p { font-size: 1rem; color: #aaa; margin-bottom: 25px; }
+        .form-group { margin-bottom: 20px; text-align: left; }
+        .form-control { width: 100%; padding: 15px; background: rgba(0, 0, 0, 0.5); border: 1px solid #444; border-radius: 8px; color: #fff; font-family: 'Poppins', sans-serif; font-size: 1rem; box-sizing: border-box; transition: border-color 0.3s, box-shadow 0.3s; }
+        .form-control:focus { outline: none; border-color: #89d0ff; box-shadow: 0 0 10px rgba(137, 208, 255, 0.3); }
+        .form-control::placeholder { color: #666; }
+        .submit-btn { width: 100%; padding: 15px; background: transparent; color: #c792ea; border: 2px solid #c792ea; border-radius: 8px; font-size: 1.2rem; font-family: 'Orbitron', sans-serif; font-weight: 700; cursor: pointer; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 2px; }
+        .submit-btn:hover:not(:disabled) { background: #c792ea; color: #000; box-shadow: 0 0 20px rgba(199, 146, 234, 0.4); }
+        .submit-btn:disabled { border-color: #555; color: #555; cursor: not-allowed; }
+        #form-status { margin-top: 15px; font-size: 1rem; height: 24px; transition: color 0.3s; }
 
-        .subtitle {
-            font-size: 1.4rem;
-            margin-top: 15px;
-            font-weight: 300;
-            letter-spacing: 2px;
-            color: #aaa;
-        }
-
-        .section {
-            padding: 60px 20px;
-            border-bottom: 1px solid #222;
-        }
-        
-        .section:last-of-type {
-            border-bottom: none;
-        }
-
-        h2 {
-            font-family: 'Orbitron', sans-serif;
-            font-size: 2.5rem;
-            color: #89d0ff;
-            margin-bottom: 25px;
-        }
-
-        p {
-            font-size: 1.15rem;
-            line-height: 1.9;
-            font-weight: 300;
-            max-width: 750px;
-            margin: 0 auto 20px auto;
-        }
-
-        .highlight {
-            font-weight: 700;
-            color: #c792ea;
-        }
-        
-        .code {
-            font-family: monospace;
-            background: rgba(255,255,255,0.1);
-            padding: 2px 6px;
-            border-radius: 4px;
-            color: #ffae57;
-        }
-
-        .domains-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            margin-top: 40px;
-        }
-
-        .domain-card {
-            background: rgba(0, 255, 255, 0.05);
-            padding: 30px;
-            border-radius: 12px;
-            border: 1px solid #005f5f;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .domain-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 30px rgba(0, 255, 255, 0.15);
-        }
-
-        .domain-card h3 {
-            font-family: 'Orbitron', sans-serif;
-            color: #00ffff;
-            margin-top: 0;
-            font-size: 1.4rem;
-        }
-
-        .price-section {
-            background: rgba(137, 208, 255, 0.1);
-            padding: 50px 20px;
-            border-radius: 15px;
-            border: 1px solid #89d0ff;
-        }
-
-        .price {
-            font-size: 4.5rem;
-            font-weight: 700;
-            color: #fff;
-            margin-bottom: 10px;
-            font-family: 'Orbitron', sans-serif;
-        }
-
-        .buy-button {
-            display: inline-block;
-            margin-top: 30px;
-            padding: 18px 45px;
-            background: linear-gradient(45deg, #89d0ff, #c792ea);
-            color: #000;
-            text-decoration: none;
-            font-size: 1.5rem;
-            font-weight: 700;
-            border-radius: 50px;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            box-shadow: 0 5px 20px rgba(137, 208, 255, 0.3);
-        }
-
-        .buy-button:hover {
-            transform: scale(1.05);
-            box-shadow: 0 8px 30px rgba(199, 146, 234, 0.4);
-        }
-
-        .contact-section {
-            padding: 40px 0;
-        }
-        
-        .email-link {
-            color: #89d0ff;
-            text-decoration: none;
-            cursor: pointer;
-            font-size: 1.2rem;
-            border-bottom: 1px dashed #89d0ff;
-            transition: color 0.3s;
-        }
-
-        .email-link:hover {
-            color: #fff;
-        }
-        
-        #copy-notification {
-            display: inline-block;
-            margin-left: 15px;
-            color: #4caf50;
-            font-weight: bold;
-            opacity: 0;
-            transition: opacity 0.5s ease;
-        }
-
+        .contact-section { padding: 40px 0; }
+        .email-link { color: #89d0ff; text-decoration: none; cursor: pointer; font-size: 1.2rem; border-bottom: 1px dashed #89d0ff; transition: color 0.3s; }
+        .email-link:hover { color: #fff; }
+        #copy-notification { display: inline-block; margin-left: 15px; color: #4caf50; font-weight: bold; opacity: 0; transition: opacity 0.5s ease; }
     </style>
 </head>
 <body>
-
     <canvas id="bg-canvas"></canvas>
-
     <div class="container">
         <header class="header">
             <h1 class="domain-title">
@@ -212,20 +82,14 @@
             </h1>
             <p class="subtitle">The Cosmic Code of Creation</p>
         </header>
-
+        
         <section class="section">
             <h2>A Number of Cosmic Order. A Word of New Life.</h2>
-            <p>
-                <span class="highlight">142857</span>. A number whispered in the halls of ancient mystics and modern mathematicians. It is the "Carousel Number," the eternal cycle born from <code class="code">1 ÷ 7</code>, a perfect, self-contained system that dances with the laws of the universe.
-            </p>
-            <p>
-                <span class="highlight">.baby</span>. A word that holds the universe of potential. It is the beginning, the innocence, the raw material of the future. It is life's most profound miracle.
-            </p>
-            <p>
-                Together, <code class="code">142857.baby</code> is a paradox and a prophecy: a <span class="highlight">miracle child born from the universe's secret code</span>. It signifies a creation perfectly aligned with cosmic law, a destiny intertwined with eternal order.
-            </p>
+            <p><span class="highlight">142857</span>. A number whispered in the halls of ancient mystics and modern mathematicians. It is the "Carousel Number," the eternal cycle born from <code class="code">1 ÷ 7</code>, a perfect, self-contained system that dances with the laws of the universe.</p>
+            <p><span class="highlight">.baby</span>. A word that holds the universe of potential. It is the beginning, the innocence, the raw material of the future. It is life's most profound miracle.</p>
+            <p>Together, <code class="code">142857.baby</code> is a paradox and a prophecy: a <span class="highlight">miracle child born from the universe's secret code</span>. It signifies a creation perfectly aligned with cosmic law, a destiny intertwined with eternal order.</p>
         </section>
-
+        
         <section class="section">
             <h2>The 6 Realms of Cosmic Potential</h2>
             <p>This domain is a beacon for ventures that dare to explore the intersection of the known and the unknown, the scientific and the spiritual. Its destiny lies in projects that redefine our future.</p>
@@ -238,23 +102,45 @@
                 <div class="domain-card"><h3>6. The Unexplained & Alien Disclosure</h3><p>A central hub for research, discussion, and authentic documentation of UFOs, ancient astronaut theories, and humanity's place among the stars.</p></div>
             </div>
         </section>
-
+        
         <section class="section">
+            <!-- Price Section -->
             <div class="price-section">
                 <h2>Own The Universal Constant of Creation</h2>
                 <div class="price">$369 USD</div>
                 <a href="https://www.spaceship.com/s/buy/142857.baby/ASzg2RWAywzFRE7f" target="_blank" class="buy-button">Secure This Cosmic Asset</a>
             </div>
+
+            <!-- Offer Form Section -->
+            <div class="offer-form-container">
+                <h3>Transmit a Signal</h3>
+                <p>Submit an alternative proposal or connect regarding development.</p>
+                <form id="offerForm" action="https://formspree.io/f/mkovvpzl" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" class="form-control" placeholder="Entity / Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" class="form-control" placeholder="Transmission Frequency (Email)" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="offer" class="form-control" placeholder="Proposed Value (USD) - Optional">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" class="form-control" rows="4" placeholder="Your Message..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submitBtn">Initiate Transfer</button>
+                    <div id="form-status"></div>
+                </form>
+            </div>
         </section>
         
         <footer class="contact-section">
-            <p>For inquiries and alternative proposals, please contact:</p>
+            <p style="font-size: 0.9rem; color: #888;">For direct communication:</p>
             <p>
                 <span id="email" class="email-link">joshua369x@gmail.com</span>
                 <span id="copy-notification">Copied!</span>
             </p>
         </footer>
-
     </div>
 
     <script>
@@ -263,10 +149,8 @@
         const ctx = canvas.getContext('2d');
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
-
         let particles = [];
         const particleChars = ['1', '4', '2', '8', '5', '7', '△', '⊛']; 
-
         class Particle {
             constructor() {
                 this.x = Math.random() * canvas.width;
@@ -291,15 +175,11 @@
                 ctx.fillText(this.char, this.x, this.y);
             }
         }
-
         function initParticles() {
             particles = [];
             let particleCount = (canvas.width * canvas.height) / 20000;
-            for (let i = 0; i < particleCount; i++) {
-                particles.push(new Particle());
-            }
+            for (let i = 0; i < particleCount; i++) { particles.push(new Particle()); }
         }
-
         function animate() {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
             for (let i = 0; i < particles.length; i++) {
@@ -308,10 +188,8 @@
             }
             requestAnimationFrame(animate);
         }
-
         initParticles();
         animate();
-
         window.addEventListener('resize', () => {
             canvas.width = window.innerWidth;
             canvas.height = window.innerHeight;
@@ -324,9 +202,64 @@
         emailLink.addEventListener('click', () => {
             navigator.clipboard.writeText('joshua369x@gmail.com').then(() => {
                 notification.style.opacity = '1';
+                setTimeout(() => { notification.style.opacity = '0'; }, 2000);
+            }).catch(err => {
+                // Fallback for clipboard API
+                const textarea = document.createElement('textarea');
+                textarea.value = 'joshua369x@gmail.com'; document.body.appendChild(textarea); textarea.select();
+                try { document.execCommand('copy'); notification.style.opacity = '1'; setTimeout(() => { notification.style.opacity = '0'; }, 2000); } catch (err) { alert('Copy failed. Please manually copy: joshua369x@gmail.com'); }
+                document.body.removeChild(textarea);
+            });
+        });
+
+        // AJAX Form Submission
+        const form = document.getElementById('offerForm');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('submitBtn');
+            const statusDiv = document.getElementById('form-status');
+            const originalBtnText = submitBtn.textContent;
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Transmitting...';
+            statusDiv.textContent = 'Establishing secure connection...';
+            statusDiv.style.color = '#89d0ff';
+
+            fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form),
+                headers: { 'Accept': 'application/json' }
+            }).then(response => {
+                if (response.ok) {
+                    statusDiv.textContent = 'Signal received. We will respond shortly.';
+                    statusDiv.style.color = '#c792ea';
+                    submitBtn.textContent = 'Success';
+                    form.reset();
+                } else {
+                    response.json().then(data => {
+                        if (Object.hasOwn(data, 'errors')) {
+                            statusDiv.textContent = data["errors"].map(error => error["message"]).join(", ");
+                        } else {
+                            statusDiv.textContent = 'Transmission failed. Please try again.';
+                        }
+                        statusDiv.style.color = '#ff6b6b';
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = originalBtnText;
+                    });
+                }
+            }).catch(error => {
+                statusDiv.textContent = 'Network error. Please try again.';
+                statusDiv.style.color = '#ff6b6b';
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalBtnText;
+            }).finally(() => {
                 setTimeout(() => {
-                    notification.style.opacity = '0';
-                }, 2000);
+                    statusDiv.textContent = '';
+                    if(submitBtn.textContent === 'Success') {
+                        submitBtn.textContent = originalBtnText;
+                        submitBtn.disabled = false;
+                    }
+                }, 5000);
             });
         });
     </script>
